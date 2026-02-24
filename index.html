@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        nav{
+            background-color:hotpink;
+            padding: 15px;
+            text-align: center;
+
+        }
+        nav a{
+               color: aliceblue;
+               margin: 20px;
+               text-decoration: none;
+               font-weight: bold;
+        }
+        nav a:hover{
+             color:pink;
+}
+
+
+header{
+    background:#f4a6b0;
+    text-align:center;
+    padding:50px;
+}
+
+img{
+    width:200px;
+    border-radius:50%;
+    box-shadow:0px 0px 15px gray;
+}
+
+section{
+    padding:40px;
+}
+
+
+.card{
+    background:white;
+    width:250px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px gray;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+
+#contact{
+    background:#f2f2f2;
+    text-align:center;
+}
+.btn{
+    background-color: bisque;
+    width: 250px;
+    margin: 10px;
+    padding:10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gold;
+}
+.dark{
+    background-color: white;
+    color: black;
+
+}
+    </style>
+</head>
+<center>
+
+<body>
+
+<h1>ARCHANA</h1>
+<p>IM CURRENTLY PURSUING MY B TECH BIOTECHNOLOGY IN PSG COLLEGE TECHNOLOGY</p>
+<p> IM ALSO INTERESTED IN WEB DEVELOPMENT AND INTERSECTION OF BIOTECHNOLOGY WITH AI</p>
+<img src="c:\Users\Kandee\Desktop\full stack development\index.html\WhatsApp Image 2026-01-02 at 6.53.13 AM.jpeg" width="200">
+<center> 
+<a href="https://www.linkedin.com/in/archana-g">My linkedin</a>
+<button class="btn" onclick="darkMode(7418867781)" >my contact</button>
+<p id="contact info"></p>
+<script>
+
+function showContact(){
+document.getElementById("contactInfo").innerHTML =
+"Email: archanagovindan008@gmail.com | Phone: "7418867781";
+}
+
+</script>
+</center>
+</body>
+</center>
+</html>
